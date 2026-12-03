@@ -1,31 +1,30 @@
-<div align="center">
+<a href="https://composer-test-six.vercel.app"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/hero-dark.svg">
+  <img src="docs/hero-light.svg" alt="Pin Generator: A web app for creating, templating and scheduling Pinterest pins." width="100%">
+</picture></a>
 
-# Pin Generator
+<p align="center">
+  <a href="https://composer-test-six.vercel.app"><img src="https://img.shields.io/badge/▶_Open_live_demo-e60023?style=for-the-badge" alt="Open live demo"></a>
+  <a href="#-quick-start"><img src="https://img.shields.io/badge/Quick_start-30363d?style=for-the-badge" alt="Quick start"></a>
+  <br>
+  <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React"> <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind CSS"> <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript">
+</p>
 
-**A web app for creating, templating and scheduling Pinterest pins.**
+<table>
+  <tr>
+    <td width="50%" valign="top">🖼️&nbsp; Pin creator with title, description and multiple image upload</td>
+    <td width="50%" valign="top">🧩&nbsp; Template gallery and a template editor</td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">🗓️&nbsp; Calendar scheduler for planned pins (react-calendar)</td>
+    <td width="50%" valign="top">🔎&nbsp; Keyword research and trend alert panels</td>
+  </tr>
+</table>
 
-<a href="https://composer-test-six.vercel.app"><img src="https://img.shields.io/badge/Live_demo-composer--test--six.vercel.app-000?style=for-the-badge&logo=vercel" alt="Live demo"></a>
+<a id="-quick-start"></a>
 
-<img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React"> <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind CSS"> <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript">
-
-</div>
-
-<br>
-
-<p align="center"><a href="https://composer-test-six.vercel.app"><img src="docs/screenshot.jpg" alt="Pin Generator home page with the feature list and pin creation form" width="900"></a></p>
-
-## About
-
-Built from a written product spec as a test assignment. The app covers the main jobs of a Pinterest marketing tool: making pins from a form, reusing templates, planning when pins go out, and researching keywords and trends.
-
-## Features
-
-- Pin creator with title, description and multiple image upload
-- Template gallery and a template editor
-- Calendar scheduler for planned pins (react-calendar)
-- Keyword research and trend alert panels
-
-## Run it locally
+<details>
+<summary><b>🚀 Quick start</b></summary>
 
 ```bash
 git clone https://github.com/Zalbo-GJ/Composer-test.git
@@ -34,7 +33,10 @@ npm install
 npm start
 ```
 
-## Tech stack
+</details>
+
+<details>
+<summary><b>🧰 Tech stack</b></summary>
 
 | Layer | Tools |
 | --- | --- |
@@ -43,6 +45,6 @@ npm start
 | Calendar | react-calendar |
 | Hosting | Vercel |
 
----
+</details>
 
-<sub>Built by <a href="https://github.com/Zalbo-GJ">Zalbo</a>.</sub>
+<p align="right"><sub>Made by <a href="https://github.com/Zalbo-GJ">Zalbo</a> · more projects on my profile</sub></p>
